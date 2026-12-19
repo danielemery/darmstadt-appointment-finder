@@ -33,8 +33,12 @@ entries a plain ping (`https://hc-ping.com/<slug>`) when everything
 succeeded, or the `/fail` endpoint with error details in the POST body when
 anything failed (plus a non-zero exit), so breakage alarms immediately.
 
-## State of the repo (as of 2026-07)
+## State of the repo (as of 2026-12)
 
+- **Temporarily archived as of 2026-12.** The deployment is stopped and
+  Renovate is disabled (`"enabled": false` in `renovate.json`), so
+  dependencies are drifting. Revival steps are in the README; expect the
+  toolchain pins and site selectors below to need refreshing first.
 - Dormant 2023–2026, modernised and working again as of 2026-07-15; see
   `TASKS.md` for the remaining backlog.
 - **The scraper is selector-driven against a third-party site.** The German

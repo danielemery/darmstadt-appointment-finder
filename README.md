@@ -4,6 +4,18 @@ Docker container to run on a CRON to check the Darmstadt public office for appoi
 
 A Playwright + TypeScript project.
 
+> [!NOTE]
+> **Archived (temporarily) as of 2026-12.** The deployment is stopped and
+> Renovate is disabled (`"enabled": false` in `renovate.json`), so
+> dependencies are not being kept up to date. To revive:
+>
+> 1. Remove `"enabled": false` from `renovate.json` and merge the pending
+>    dependency updates.
+> 2. Check the flow still works against the live site (`npm run start:dev`)
+>    and re-record the fixture (`npm run fixtures:record`) if selectors
+>    changed.
+> 3. Cut a release and resume the CronJob.
+
 ## Notes
 
 - Watches any number of Darmstadt appointment types, declared in a config file.
